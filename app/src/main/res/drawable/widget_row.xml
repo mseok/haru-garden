@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A row of a connected group. The level says which corners are at the outside: 8 top left, 4 top right, 2 bottom left, 1 bottom right. -->
+<level-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:minLevel="0" android:maxLevel="0"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="5dp" android:topRightRadius="5dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="5dp" /></shape></item>
+    <item android:minLevel="1" android:maxLevel="1"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="5dp" android:topRightRadius="5dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="18dp" /></shape></item>
+    <item android:minLevel="2" android:maxLevel="2"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="5dp" android:topRightRadius="5dp" android:bottomLeftRadius="18dp" android:bottomRightRadius="5dp" /></shape></item>
+    <item android:minLevel="3" android:maxLevel="3"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="5dp" android:topRightRadius="5dp" android:bottomLeftRadius="18dp" android:bottomRightRadius="18dp" /></shape></item>
+    <item android:minLevel="4" android:maxLevel="4"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="5dp" android:topRightRadius="18dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="5dp" /></shape></item>
+    <item android:minLevel="5" android:maxLevel="5"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="5dp" android:topRightRadius="18dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="18dp" /></shape></item>
+    <item android:minLevel="8" android:maxLevel="8"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="18dp" android:topRightRadius="5dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="5dp" /></shape></item>
+    <item android:minLevel="10" android:maxLevel="10"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="18dp" android:topRightRadius="5dp" android:bottomLeftRadius="18dp" android:bottomRightRadius="5dp" /></shape></item>
+    <item android:minLevel="12" android:maxLevel="12"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="18dp" android:topRightRadius="18dp" android:bottomLeftRadius="5dp" android:bottomRightRadius="5dp" /></shape></item>
+    <item android:minLevel="15" android:maxLevel="15"><shape><solid android:color="#FFF" /><corners android:topLeftRadius="18dp" android:topRightRadius="18dp" android:bottomLeftRadius="18dp" android:bottomRightRadius="18dp" /></shape></item>
+</level-list>

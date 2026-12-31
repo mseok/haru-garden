@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The garden alone, with the pill as the one thing to press. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_page" android:clipToOutline="true" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="31">
+    <FrameLayout android:id="@+id/garden" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@+id/scene" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" />
+    </FrameLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:orientation="vertical" android:padding="8dp">
+        <TextView android:id="@+id/status" style="@style/WidgetText" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:importantForAccessibility="no"
+            android:maxLines="1" android:paddingBottom="4dp" android:textSize="13sp" />
+        <LinearLayout android:id="@+id/rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</FrameLayout>

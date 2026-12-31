@@ -1,0 +1,4 @@
+<resources>
+    <!-- Seen for a moment, before the app has drawn the widget in the colours of the season. -->
+    <color name="widget_page">#EEF3E9</color>
+</resources>
